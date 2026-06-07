@@ -72,6 +72,20 @@
     </dependency>
 
     <dependency>
+      <groupId>org.apache.batik</groupId>
+      <artifactId>batik-util</artifactId>
+      <version>1.7</version>
+      <scope>compile</scope>
+    </dependency>
+
+    <dependency>
+      <groupId>org.apache.batik</groupId>
+      <artifactId>batik-xml</artifactId>
+      <version>1.7</version>
+      <scope>compile</scope>
+    </dependency>
+
+    <dependency>
       <groupId>org.tigris.swidgets</groupId>
       <artifactId>swidgets</artifactId>
       <version>0.1.4-5</version>
